@@ -1,0 +1,57 @@
+0 verbose cli /Users/jaypearce/.nvm/versions/node/v18.20.8/bin/node /Users/jaypearce/.nvm/versions/node/v18.20.8/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/Users/jaypearce/.nvm/versions/node/v18.20.8/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/jaypearce/Documents/Jazie Consult/VS Projects/Prime Social /.npmrc
+5 silly config load:file:/Users/jaypearce/.npmrc
+6 silly config load:file:/Users/jaypearce/.nvm/versions/node/v18.20.8/etc/npmrc
+7 verbose title npm i
+8 verbose argv "i" "--legacy-peer-deps"
+9 verbose logfile logs-max:10 dir:/Users/jaypearce/Documents/Jazie Consult/VS Projects/Prime Social /.npm-cache/_logs/2025-09-17T10_47_06_247Z-
+10 verbose logfile /Users/jaypearce/Documents/Jazie Consult/VS Projects/Prime Social /.npm-cache/_logs/2025-09-17T10_47_06_247Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @rainbow-me/rainbowkit@^2.1.4
+15 silly packumentCache full:https://registry.npmjs.org/@rainbow-me%2frainbowkit cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@rainbow-me%2frainbowkit 480ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@rainbow-me%2frainbowkit set size:undefined disposed:false
+18 silly fetch manifest @zoralabs/protocol-sdk@^0.8.0
+19 silly packumentCache full:https://registry.npmjs.org/@zoralabs%2fprotocol-sdk cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@zoralabs%2fprotocol-sdk 1540ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@zoralabs%2fprotocol-sdk set size:undefined disposed:false
+22 silly fetch manifest clsx@^2.1.1
+23 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/clsx 32ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/clsx set size:undefined disposed:false
+26 silly fetch manifest next@^14.2.5
+27 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+28 silly fetch manifest react@^18.3.1
+29 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/react 418ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+32 silly fetch manifest react-dom@^18.3.1
+33 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/react-dom 382ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+36 silly fetch manifest tailwindcss@^3.4.10
+37 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/tailwindcss 632ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:undefined disposed:false
+40 silly fetch manifest wagmi@^2.13.0
+41 silly packumentCache full:https://registry.npmjs.org/wagmi cache-miss
+42 silly fetch manifest viem@^2.21.28
+43 silly packumentCache full:https://registry.npmjs.org/viem cache-miss
+44 silly fetch manifest zod@^3.23.8
+45 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+46 silly fetch manifest @types/node@^20.14.10
+47 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+48 silly fetch manifest @types/react@^18.3.3
+49 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+50 silly fetch manifest @types/react-dom@^18.3.0
+51 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 61ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+54 silly fetch manifest autoprefixer@^10.4.19
+55 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+56 silly fetch manifest postcss@^8.4.38
